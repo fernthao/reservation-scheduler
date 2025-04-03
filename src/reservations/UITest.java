@@ -43,7 +43,7 @@ public class UITest {
     @Test
     public void testDetectOverlaps_FileNotFound() {
         UI ui = new UI();
-        List<Event> overlaps = ui.detectOverlaps("non_existent_file.txt");
+        List<Event> overlaps = ui.detectOverlaps("non_existent_file");
         assertTrue(overlaps.isEmpty());
     }
 

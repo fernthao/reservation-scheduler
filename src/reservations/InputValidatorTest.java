@@ -17,11 +17,11 @@ public class InputValidatorTest {
             writer.write("3\n");
             writer.write("10 20\n");
             writer.write("25 15\n"); // Should be swapped
-            writer.write("0 45"); // Should be corrected
+            writer.write("0 45\n"); // Should be corrected
             writer.write("400 5\n"); // Should be corrected
             writer.write("abc 50 xyz 100\n"); // Extract 50, 100
-            writer.write("12 30 45"); // Extract first two
-            writer.write("hjhjhj"); // Not enough dates
+            writer.write("12 30 45\n"); // Extract first two
+            writer.write("8\n"); // Not enough dates
             writer.write("bad data\n"); // Should be ignored
         }
     }
@@ -53,10 +53,10 @@ public class InputValidatorTest {
     @Test
     public void testInvalidFileHandling() {
         try {
-            InputValidator.readAndValidateInput("non_existent.txt");
+            InputValidator.readAndValidateInput("non_existent");
             fail("Expected IOException");
         } catch (IOException e) {
-            assertTrue(e.getMessage().contains("non_existent.txt"));
+            assertTrue(e.getMessage().contains("non_existent"));
         }
     }
 }

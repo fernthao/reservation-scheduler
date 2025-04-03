@@ -30,6 +30,7 @@ public class InputValidator {
                     break;
                 } else {
                     logger.warning("Invalid input, skipping line " + lineNum + "\nContent: " + line);
+                    lineNum++;
                 }
             }
 
