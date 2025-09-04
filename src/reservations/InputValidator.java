@@ -15,6 +15,7 @@ public class InputValidator {
 
     // IOException is handled at the caller method
     public static List<Event> readAndValidateInput(String filename) throws IOException {
+        // TODO Call scheduler here, so don't call it in UI
         List<Event> validEvents = new ArrayList<>();
         // try-with-resources statement for automatic closing of reader
         try (BufferedReader reader = new BufferedReader(new FileReader(filename))) {

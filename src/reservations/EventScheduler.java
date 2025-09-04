@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-public class EventScheduler {
+class EventScheduler {
     private final List<Event> events;
 
     private EventScheduler(List<Event> events) {

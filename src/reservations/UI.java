@@ -11,7 +11,7 @@ public class UI {
     List<Event> overlappingEvents = new ArrayList<>();
     try {
         List<Event> eventData = InputValidator.readAndValidateInput(filename);
-        EventScheduler scheduler = EventScheduler.of(eventData);
+        EventScheduler scheduler = EventScheduler.of(eventData); // never call
         overlappingEvents =  scheduler.detectOverlaps();
     } catch (IOException e) {
         System.err.println("Error reading file: " + e.getMessage());
